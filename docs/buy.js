@@ -9,7 +9,7 @@
 // Paddle の client-side token（live_…）。ページに載せて公開するもので、秘密ではない。
 // Profilink・TouchRotator と同じ Paddle アカウントなら、Profilink の site/buy.js と同じ値。
 const PADDLE_TOKEN = "live_caa95e53994f8145b0400f7618d";
-// Shotdrop（98 円・買い切り）の価格 ID。Paddle で商品と価格を作ったら入れる（pri_…）。
+// Shotdrop（100 円・買い切り）の価格 ID。Paddle で商品と価格を作ったら入れる（pri_…）。
 const PADDLE_PRICE = "pri_01m81mvmefe8tp5d4wwczewqdp";
 // ▲▲ ここまで ▲▲
 // ページの言語（<html lang>）。英語のページでは購入画面と購入後のページも英語にする。
